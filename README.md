@@ -1,18 +1,19 @@
 # Hi, I'm Priyanka 👋
 
-💻 **Software Engineer** — Distributed Systems · AI Integration
-🏢 **Currently at JMA Wireless** — building enterprise product features and internal platforms
-📱 **Previously at Paytm Money** (One97 Communications) — production fintech systems, 90M+ monthly users
+💻 **Software Engineer** — Backend & Distributed Systems · AI Integration
+🏢 **Currently at JMA Wireless** — building enterprise product features and internal platform tooling
+📱 **Previously at Paytm Money** (One97 Communications) — production fintech systems on a large-scale B2C platform
 🎓 **M.S. Computer Science** — Syracuse University (GPA 3.6/4.0)
 
 ---
 
 ## 🧠 About Me
 
-- **2.5+ years of production engineering experience** — including customer-facing workflows and APIs at **Paytm Money** directly serving millions of active user sessions
-- Built **distributed job queues** (Redis, FastAPI, PostgreSQL) and **AI-powered security pipelines** (Llama 3, Ollama) — both live on GitHub
-- Strong in **API design**, **distributed systems**, **system reliability**, and integrating **local LLMs** into production-style architectures
-- Currently building product features and internal platforms at **JMA Wireless**; previously built backend REST APIs at **Syracuse University** (Node.js, PostgreSQL, RBAC, audit logging)
+- **~3 years of engineering experience** across backend and full-stack development in fintech and enterprise environments
+- Built customer-facing investment workflows and APIs at **Paytm Money** (React, Svelte), and backend REST APIs at **Syracuse University** (Node.js, PostgreSQL, RBAC, audit logging)
+- Built a **distributed job queue** (Redis, FastAPI, PostgreSQL) and an **AI-powered security log analyzer** (Gemma 3 via Ollama) — both live on GitHub
+- Currently contributing to feature development and internal platform tooling at **JMA Wireless**
+- Strong in **API design**, **distributed systems**, and integrating **locally hosted LLMs** into production-style architectures
 
 ---
 
@@ -20,8 +21,8 @@
 
 | Project | What it does | Key Engineering | Stack |
 |---|---|---|---|
-| [Distributed Job Processing System](https://github.com/PriyaJ31/distributed-job-processing-system) | Async job queue with full lifecycle management | Redis `BLPOP`, atomic job-claim, retry API, PostgreSQL state persistence | FastAPI · Redis · PostgreSQL · Docker |
-| [AI Security Log Analyzer](https://github.com/PriyaJ31/ai-security-log-analyzer) | Linux log ingestion → LLM-powered threat analysis | Multi-stage pipeline, idempotent incident generation, DB-cached LLM responses | FastAPI · Llama 3 · PostgreSQL · Docker |
+| [Distributed Job Processing System](https://github.com/PriyaJ31/distributed-job-processing-system) | Async job queue with full lifecycle management | Redis `BLPOP`-based queue consumption, retry-limit handling, job cancellation, PostgreSQL state persistence | FastAPI · Redis · PostgreSQL · Docker |
+| [AI Security Log Analyzer](https://github.com/PriyaJ31/ai-security-log-analyzer) | Linux log ingestion → LLM-powered threat analysis | Multi-stage detection pipeline, persisted AI analysis with reuse to avoid redundant LLM calls | FastAPI · Gemma 3 (Ollama) · PostgreSQL · Docker |
 
 ---
 
@@ -39,11 +40,11 @@
 **Frontend:**
 `React` `Svelte` `HTML` `CSS`
 
-**Cloud & DevOps:**
-`AWS` `Docker` `Docker Compose` `CI/CD` `Linux` `Git`
+**DevOps:**
+`Docker` `Docker Compose` `CI/CD` `Linux` `Git`
 
 **AI / ML:**
-`LLMs` `Ollama (Llama 3)` `Prompt Engineering` `scikit-learn` `NumPy` `Pandas` `NLP`
+`LLMs` `Ollama (Gemma 3)` `Prompt Engineering` `scikit-learn` `NumPy` `Pandas` `NLP`
 
 **Testing:**
 `Pytest` `Jest` `Cypress` `Unit Testing` `Integration Testing`
