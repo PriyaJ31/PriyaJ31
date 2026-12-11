@@ -5,35 +5,23 @@
 📱 **Previously at Paytm Money** (One97 Communications) — production fintech systems on a large-scale B2C platform
 🎓 **M.S. Computer Science** — Syracuse University (GPA 3.6/4.0)
 
-I like backend systems that stay correct when things go wrong: retries, crashes, and thousands of users at once.
-
 ---
 
 ## 🧠 About Me
 
 - **~3 years of engineering experience** across backend and full-stack development in fintech and enterprise environments
 - Built customer-facing investment workflows and APIs at **Paytm Money** (React, Svelte), and backend REST APIs at **Syracuse University** (Node.js, PostgreSQL, RBAC, audit logging)
-- Built a **high-concurrency ticket-booking platform** (Spring Boot, Redis, PostgreSQL), a **distributed job queue** (Redis, FastAPI, PostgreSQL) and an **AI-powered security log analyzer** (Gemma 3 via Ollama), all live on GitHub
+- Built a **high-concurrency ticket-booking platform** (Spring Boot, Redis, PostgreSQL), a **distributed job queue** (Redis, FastAPI, PostgreSQL) and an **AI-powered security log analyzer** (Gemma 3 via Ollama) — all live on GitHub
+- Currently contributing to feature development and internal platform tooling at **JMA Wireless**
 - Strong in **API design**, **distributed systems**, and integrating **locally hosted LLMs** into production-style architectures
 
 ---
 
-## 🚀 Featured Project
-
-### [TicketRush](https://github.com/PriyaJ31/ticketrush) — zero double bookings under heavy load
-
-A ticket-booking platform built around one promise: **no seat is sold twice and no customer is charged twice**, even when thousands of people click at the same moment.
-
-- **Two-layer seat safety:** Redis holds (`SET NX EX`) for fairness; PostgreSQL optimistic locking plus a unique constraint for correctness
-- **Idempotent payments:** safe retries with idempotency keys, a timeout treated as "unknown" rather than "failed", and automatic refunds when a seat is lost after paying
-- **Reliable events:** transactional outbox → Redis Streams, with deduplication and a dead-letter stream
-- **Proven, not claimed:** 5000 concurrent users competing for 500 seats → exactly **500 sold, 0 double bookings**, verified by ten SQL consistency checks; 167 automated tests; GitHub Actions CI
-- **Stack:** Java 21 · Spring Boot · PostgreSQL · Redis · React · k6 · Prometheus · Grafana · Docker
-
-### More projects
+## 🚀 Featured Projects
 
 | Project | What it does | Key Engineering | Stack |
 |---|---|---|---|
+| [TicketRush](https://github.com/PriyaJ31/ticketrush) | High-concurrency ticket booking: no seat sold twice, no customer charged twice | Redis `SET NX EX` seat holds, PostgreSQL optimistic locking + unique constraint, idempotent payments, transactional outbox to Redis Streams; 5000 users vs 500 seats → 500 sold, 0 double bookings | Spring Boot · PostgreSQL · Redis · React · k6 · Docker |
 | [Distributed Job Processing System](https://github.com/PriyaJ31/distributed-job-processing-system) | Async job queue with full lifecycle management | Redis `BLPOP`-based queue consumption, retry-limit handling, job cancellation, PostgreSQL state persistence | FastAPI · Redis · PostgreSQL · Docker |
 | [AI Security Log Analyzer](https://github.com/PriyaJ31/ai-security-log-analyzer) | Linux log ingestion → LLM-powered threat analysis | Multi-stage detection pipeline, persisted AI analysis with reuse to avoid redundant LLM calls | FastAPI · Gemma 3 (Ollama) · PostgreSQL · Docker |
 
@@ -45,7 +33,7 @@ A ticket-booking platform built around one promise: **no seat is sold twice and 
 `Python` `Java` `JavaScript` `TypeScript` `SQL` `C++`
 
 **Backend & Systems:**
-`Spring Boot` `FastAPI` `Node.js` `Flask` `REST APIs` `JWT` `RBAC` `System Design` `Distributed Systems`
+`FastAPI` `Spring Boot` `Node.js` `Flask` `REST APIs` `JWT` `RBAC` `System Design` `Distributed Systems`
 
 **Databases & Messaging:**
 `PostgreSQL` `MySQL` `MongoDB` `Redis` `Redis Streams`
@@ -53,14 +41,14 @@ A ticket-booking platform built around one promise: **no seat is sold twice and 
 **Frontend:**
 `React` `Svelte` `Tailwind` `HTML` `CSS`
 
-**DevOps & Observability:**
-`Docker` `Docker Compose` `GitHub Actions` `CI/CD` `Prometheus` `Grafana` `Linux` `Git`
+**DevOps:**
+`Docker` `Docker Compose` `CI/CD` `GitHub Actions` `Prometheus` `Grafana` `Linux` `Git`
 
 **AI / ML:**
 `LLMs` `Ollama (Gemma 3)` `Prompt Engineering` `scikit-learn` `NumPy` `Pandas` `NLP`
 
 **Testing:**
-`JUnit` `Testcontainers` `k6` `Pytest` `Jest` `Vitest` `Cypress` `Unit Testing` `Integration Testing`
+`Pytest` `Jest` `Cypress` `JUnit` `Testcontainers` `Vitest` `k6` `Unit Testing` `Integration Testing`
 
 ---
 
