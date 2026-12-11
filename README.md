@@ -1,9 +1,9 @@
 # Hi, I'm Priyanka 👋
 
-💻  **Software Engineer** — Backend & Distributed Systems · AI Integration
-🏢  **Currently at JMA Wireless** — building enterprise product features and internal platform tooling
-📱  **Previously at Paytm Money** (One97 Communications) — production fintech systems on a large-scale B2C platform
-🎓  **M.S. Computer Science** — Syracuse University (GPA 3.6/4.0)
+💻 **Software Engineer** — Backend & Distributed Systems · AI Integration<br>
+🏢 **Currently at JMA Wireless** — building enterprise product features and internal platform tooling<br>
+📱 **Previously at Paytm Money** (One97 Communications) — production fintech systems on a large-scale B2C platform<br>
+🎓 **M.S. Computer Science** — Syracuse University (GPA 3.6/4.0)
 
 ---
 
@@ -29,25 +29,25 @@
 
 ## ⚙️ Tech Stack
 
-**Languages:**
+**Languages:**<br>
 `Python` `Java` `JavaScript` `TypeScript` `SQL` `C++`
 
-**Backend & Systems:**
+**Backend & Systems:**<br>
 `FastAPI` `Spring Boot` `Node.js` `Flask` `REST APIs` `JWT` `RBAC` `System Design` `Distributed Systems`
 
-**Databases & Messaging:**
+**Databases & Messaging:**<br>
 `PostgreSQL` `MySQL` `MongoDB` `Redis` `Redis Streams`
 
-**Frontend:**
+**Frontend:**<br>
 `React` `Svelte` `Tailwind` `HTML` `CSS`
 
-**DevOps:**
+**DevOps:**<br>
 `Docker` `Docker Compose` `CI/CD` `GitHub Actions` `Prometheus` `Grafana` `Linux` `Git`
 
-**AI / ML:**
+**AI / ML:**<br>
 `LLMs` `Ollama (Gemma 3)` `Prompt Engineering` `scikit-learn` `NumPy` `Pandas` `NLP`
 
-**Testing:**
+**Testing:**<br>
 `Pytest` `Jest` `Cypress` `JUnit` `Testcontainers` `Vitest` `k6` `Unit Testing` `Integration Testing`
 
 ---
