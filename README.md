@@ -1,9 +1,9 @@
 # Hi, I'm Priyanka 👋
 
-💻 **Software Engineer** — Backend & Distributed Systems · AI Integration
-🏢 **Currently at JMA Wireless** — building enterprise product features and internal platform tooling
-📱 **Previously at Paytm Money** (One97 Communications) — production fintech systems on a large-scale B2C platform
-🎓 **M.S. Computer Science** — Syracuse University (GPA 3.6/4.0)
+💻  **Software Engineer** — Backend & Distributed Systems · AI Integration
+🏢  **Currently at JMA Wireless** — building enterprise product features and internal platform tooling
+📱  **Previously at Paytm Money** (One97 Communications) — production fintech systems on a large-scale B2C platform
+🎓  **M.S. Computer Science** — Syracuse University (GPA 3.6/4.0)
 
 ---
 
